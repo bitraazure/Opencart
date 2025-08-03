@@ -1,0 +1,50 @@
+Logout link not visible: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator('a[href*=\'logout\']') to be visible
+
+    at MyAccountPage.isLogoutVisible (C:\JenkinsWorkspaces\Opencart\pages\MyAccountPage.ts:29:30)
+    at C:\JenkinsWorkspaces\Opencart\tests\Login.spec.ts:50:29 {
+  name: 'TimeoutError',
+  [Symbol(step)]: {
+    stepId: 'pw:api@18',
+    location: {
+      file: 'C:\\JenkinsWorkspaces\\Opencart\\pages\\MyAccountPage.ts',
+      line: 29,
+      column: 30,
+      function: 'MyAccountPage.isLogoutVisible'
+    },
+    category: 'pw:api',
+    title: "Wait for selector locator('a[href*=\\'logout\\']')",
+    apiName: 'locator.waitFor',
+    params: {
+      selector: "a[href*='logout']",
+      strict: true,
+      omitReturnValue: true,
+      state: 'visible',
+      timeout: 5000
+    },
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@18',
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1754049246451,
+    error: {
+      message: 'TimeoutError: locator.waitFor: Timeout 5000ms exceeded.\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('a[href*=\\'logout\\']') to be visible\x1B[22m\n",
+      stack: 'TimeoutError: locator.waitFor: Timeout 5000ms exceeded.\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('a[href*=\\'logout\\']') to be visible\x1B[22m\n" +
+        '\n' +
+        '    at MyAccountPage.isLogoutVisible (C:\\JenkinsWorkspaces\\Opencart\\pages\\MyAccountPage.ts:29:30)\n' +
+        '    at C:\\JenkinsWorkspaces\\Opencart\\tests\\Login.spec.ts:50:29',
+      cause: undefined
+    }
+  }
+}
